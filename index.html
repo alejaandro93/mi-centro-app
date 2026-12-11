@@ -57,7 +57,8 @@ h2{font-size:1.12rem;font-weight:600;margin-bottom:10px;letter-spacing:.01em}
 
 /* Estanterías */
 .series{display:grid;gap:var(--gap);grid-template-columns:repeat(6,minmax(0,1fr))}
-.doble{display:grid;gap:var(--gap) calc(var(--gap)*1.6);grid-template-columns:1fr 1fr}
+.doble{display:grid;gap:var(--gap) calc(var(--gap)*1.6);grid-template-columns:2fr 3fr}
+.duo{display:grid;gap:var(--gap);grid-template-columns:repeat(2,minmax(0,1fr))}
 .trio{display:grid;gap:var(--gap);grid-template-columns:repeat(3,minmax(0,1fr))}
 .app{position:relative;overflow:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;aspect-ratio:1.18;border-radius:24px;padding:10px;text-align:center;color:#fff;text-decoration:none;
   background:linear-gradient(155deg,var(--a),var(--b));border:1px solid var(--line);box-shadow:0 18px 34px -20px var(--a),inset 0 1px 0 rgb(255 255 255/.25);transition:transform .18s cubic-bezier(.2,.8,.2,1),filter .18s}
@@ -87,7 +88,7 @@ li{display:flex;gap:14px;align-items:center;padding:10px 14px 10px 10px;border-r
 .fuentes a{color:var(--text)}
 a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
 
-@media (max-width:1000px){.series{grid-template-columns:repeat(3,minmax(0,1fr))}.doble{grid-template-columns:1fr}.hero{grid-template-columns:1fr}}
+@media (max-width:1000px){.series{grid-template-columns:repeat(3,minmax(0,1fr))}.doble{grid-template-columns:1fr}.duo .app{aspect-ratio:1.8}.hero{grid-template-columns:1fr}}
 .app[aria-label="Prime Video"] svg{width:66%;max-width:112px}
 @media (min-width:621px) and (max-width:1000px){.app em{font-size:2.1rem}.app span{font-size:1rem}.app svg{max-width:92px}.app[aria-label="Prime Video"] svg{max-width:150px}}
 @media (max-width:620px){ol{grid-template-columns:1fr}.app{border-radius:20px}.app span{font-size:.75rem}.cuenta div{min-width:62px}}
@@ -118,10 +119,9 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offse
   <div class="doble">
     <section>
       <h2>Deporte</h2>
-      <div class="trio">
+      <div class="duo">
         <a class="app" style="--a:#ff7900;--b:#4a1d00" href="shortcuts://run-shortcut?name=Abrir%20Orange"><em>Orange<br>TV</em></a>
         <a class="app" style="--a:#12a07c;--b:#032f26" href="shortcuts://run-shortcut?name=Abrir%203Cat"><em>Esport3</em><span>En directo</span></a>
-        <a class="app" style="--a:#2f7fc4;--b:#07233d" href="shortcuts://run-shortcut?name=Abrir%20RTVE"><em>tdp</em><span>Teledeporte</span></a>
       </div>
     </section>
     <section>
